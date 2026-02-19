@@ -1,0 +1,26 @@
+{
+  "name": "secure-file-config-manager",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Secure File Configuration Manager - Upload, store, and analyze files for security risks",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^10.14.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-dropzone": "^14.2.9",
+    "react-circular-progressbar": "^2.1.0",
+    "framer-motion": "^11.11.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
+  }
+}
